@@ -1,4 +1,4 @@
-On this page frequently asked questions and situation in using apptech Power CID Portal are collected and provided with explanations.
+This page collects frequently asked questions and situations when using the apptech Power CID Portal and provides explanations to help develop a better understanding of its extensive features.
 
 ***
 ### Who develops the apptech Power CID Portal?
