@@ -25,7 +25,7 @@ The required admin consent includes the following permissions:
     * Allows the app to read your users' primary email address
     * The apptech Power CID Portal uses this permission to query a user's email address. 
 
-**Since all permissions are granted only on a delegated basis, the apptech Power CID Portal always acts in the context of the acting user and thus also with his respective personal permissions (does not apply to Dataverse operations). **
+**Since all permissions are granted only on a delegated basis, the apptech Power CID Portal always acts in the context of the acting user and thus also with his respective personal permissions (does not apply to Dataverse operations).**
 
 ## Granting of admin consent by administrator directly
 
