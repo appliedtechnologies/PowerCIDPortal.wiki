@@ -28,6 +28,13 @@ The required admin consent includes the following permissions:
 **Since all permissions are granted only on a delegated basis, the apptech Power CID Portal always acts in the context of the acting user and thus also with his respective personal permissions (does not apply to Dataverse operations).**
 
 ## Granting of admin consent by administrator directly
+If an administrator wants to grant the required admin consent directly with a correspondingly authorized account, a regular login on the start page of the [apptech Power CID Portal](https://powercid.apptech.de/) is required here. The account used must have the necessary permissions to grant an admin consent. 
+
+![Screenshot 2023-07-21 170358](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/11dd1318-4451-4228-a5e7-33f44e1b1173)
+
+The option for granting admin consent then appears. The "Consent on behalf of your organization" checkbox must always be selected here.
+
+You will be redirected back to the apptech Power CID Portal home page. The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 ## Granting of admin consent after request by a user
 
