@@ -1,4 +1,4 @@
-The apptech Power CID Portal seamlessly integrates with the Azure Active Directory of any tenant. This enables easy authentication and authorization of users and access to Dataverse environments without manual handling of credentials. The initial setup of the apptech Power CID Portal in a client requires a few steps, which are described below.
+The apptech Power CID Portal seamlessly integrates with the Azure Active Directory of any tenant. This enables easy authentication and authorization of users and access to Dataverse environments without manual handling of credentials. The initial setup of the apptech Power CID Portal in a tenant requires a few steps, which are described below.
 # Admin consent
 A one-time grant of admin consent is required to use the apptech Power CID Portal in a tenant. This can be done either by an administrator personally or after prior request by a user (if enabled in the tenant). To grant admin consent, a role with rights to [grant rights to an application](https://learn.microsoft.com/en-us/azure/active-directory/roles/custom-consent-permissions) is usually required, such as a Global Administrator or Privileged Role Administrator.
 
