@@ -62,4 +62,10 @@ A separate pop-up opens for this.
 The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 # Ownership
+Owners can be assigned to an application within Azure Active Directory. [This is a standard feature of Azure Active Directory.](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/overview-assign-app-owners) The owner is allowed to assign roles to other users. In addition, the apptech Power CID Portal uses the ownership property to access further administrative configuration options, such as the allocation of the linked GitHub repository, within the portal. 
+
+[Assigning owners to an application](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/assign-app-owners?pivots=portal) must be done by a user with appropriate administrative permissions within Azure Active Directory. 
+
+![Screenshot 2023-07-24 111643](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/4845fdcd-0a16-4354-85b9-0af715b15f08)
+
 ## Unilateral synchronization of ownership and administrator role
