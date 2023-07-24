@@ -69,6 +69,20 @@ Owners can be assigned to an application within Azure Active Directory. [This is
 ![Screenshot 2023-07-24 111643](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/4845fdcd-0a16-4354-85b9-0af715b15f08)
 
 ## Unilateral synchronization of ownership and administrator role
-All owners of the application in Azure Active Directory automatically receive the "at Power CID Admin" role in the apptech Power CID Portal, with which all functions are accessible. Each time a user logs in, the system checks whether their ownership in Azure Active Directory has changed. If this is the case, the role "at Power CID Admin" is automatically granted or revoked. This means that there is a regular one-way synchronisation between the property as owner of the application in the Azure Active Directory and the administrator role within the portal for each user.
+All owners of the application in Azure Active Directory automatically receive the "at Power CID Admin" role in the apptech Power CID Portal, with which all functions are accessible. If a user is no longer aowner, this role is automatically revoked. This synchronisation is triggered in two ways:
+* Each time an administrator logs in
+* Click on the button "Sync Admin Role" on the user page of the apptech Power CID Portal. 
 
-In order for a user to receive the administrator role within the portal and to be able to use the associated functions, he must log in to the apptech Power CID portal once again after he has been deposited as the owner (see [Ownership](https://github.com/appliedtechnologies/PowerCIDPortal/wiki/Setup-and-maintenance-of-a-tenant/#ownership)).
+![Screenshot 2023-07-24 155046](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/0d8c9088-f374-4eb0-99b5-f8c9e145453a)
+
+If, during a user's login, the portal detects that a synchronisation is pending for the user because the user's owner status has recently changed (see [Ownership](https://github.com/appliedtechnologies/PowerCIDPortal/wiki/Setup-and-maintenance-of-a-tenant/#ownership)), the user is notified of this with a pop-up. This pop-up exists in two versions: 
+
+After a user has been added as owner, it is sufficient for the user to log in again to complete the synchronisation. 
+
+![Screenshot 2023-07-24 143655](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/fa2646af-c011-48a5-a16d-cbfbdf680a8e)
+
+If a user has been removed as owner, he/she can only use the apptech Power CID Portal again if a remaining administrator has triggered a synchronisation (login of an administrator or button in the user overview, see above).
+
+![Screenshot 2023-07-24 142657](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/8b661a4a-a8a4-4c47-bf64-a60da7ed8f3c)
+
+Manual assignment of the user role "at Power CID Admin" is not possible via the user administration integrated in the apptech Power CID Portal. If a user is to be assigned this role, it is mandatory that this user be stored as the owner of the application in the Azure Active Directory (see  [Ownership](https://github.com/appliedtechnologies/PowerCIDPortal/wiki/Setup-and-maintenance-of-a-tenant/#ownership)).
