@@ -32,15 +32,34 @@ If an administrator wants to grant the required admin consent directly with a co
 
 ![Screenshot 2023-07-21 170358](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/11dd1318-4451-4228-a5e7-33f44e1b1173)
 
-The option for granting admin consent then appears. The "Consent on behalf of your organization" checkbox must always be selected here.
+The option for granting admin consent then appears. **The "Consent on behalf of your organization" checkbox must always be selected here.**
 
 ![Screenshot 2023-07-21 155214](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/efd9b4c7-a66a-4902-b09d-57742bd0e2e3)
 
 You will be redirected back to the apptech Power CID Portal home page. The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 ## Granting of admin consent after request by a user
+[If this function is active in the Azure Active Directory](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/configure-admin-consent-workflow), a user without administrative permissions can request Admin Consent from their administrators. To do this, the user without administrative permissions logs on to the homepage of the [apptech Power CID Portal](https://powercid.apptech.de/). 
 
-You will be redirected back to the apptech Power CID Portal home page. The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
+![Screenshot 2023-07-21 170358](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/11dd1318-4451-4228-a5e7-33f44e1b1173)
+
+A notification text must then be entered before the request can be sent to the administrators.
+
+![Screenshot 2023-07-21 154415](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/ef680c43-27e9-4818-a9f9-19f4aaa226df)
+
+Subsequently, this request can be answered by an administrator. [The administrator will find the request in the "Admin consent request" page of the Enterprise applications within the Azure Active Directory](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/review-admin-consent-requests).  
+
+![Screenshot 2023-07-21 155116](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/7057de1f-ea3b-408c-8e22-2e6bfd6f82f6)
+
+After clicking on "Review permissions and consent", the administrator can grant the requested permissions.
+
+![Screenshot 2023-07-21 155131](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/a8811942-5493-44a2-aa90-e780f294ee8e)
+
+A separate pop-up opens for this.
+
+![Screenshot 2023-07-21 155151](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/d3728b21-73b7-41eb-903c-3d0fc2009eb3)
+
+The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 # Ownership
 ## Unilateral synchronization of ownership and administrator role
