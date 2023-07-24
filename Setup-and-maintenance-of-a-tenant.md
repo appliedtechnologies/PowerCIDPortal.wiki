@@ -34,9 +34,13 @@ If an administrator wants to grant the required admin consent directly with a co
 
 The option for granting admin consent then appears. The "Consent on behalf of your organization" checkbox must always be selected here.
 
+![Screenshot 2023-07-21 155214](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/efd9b4c7-a66a-4902-b09d-57742bd0e2e3)
+
 You will be redirected back to the apptech Power CID Portal home page. The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 ## Granting of admin consent after request by a user
+
+You will be redirected back to the apptech Power CID Portal home page. The admin consent was successfully granted. Subsequently, the [owners should be configured](#ownership).
 
 # Ownership
 ## Unilateral synchronization of ownership and administrator role
