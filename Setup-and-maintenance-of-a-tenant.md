@@ -69,7 +69,7 @@ Owners can be assigned to an application within Azure Active Directory. [This is
 ![Screenshot 2023-07-24 111643](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/4845fdcd-0a16-4354-85b9-0af715b15f08)
 
 ## Unilateral synchronization of ownership and administrator role
-All owners of the application in Azure Active Directory automatically receive the "at Power CID Admin" role in the apptech Power CID Portal, with which all functions are accessible. If a user is no longer aowner, this role is automatically revoked. This synchronisation is triggered in two ways:
+All owners of the application in Azure Active Directory automatically receive the "at Power CID Admin" role in the apptech Power CID Portal, with which all functions are accessible. If a user is no longer an owner, this role is automatically revoked. This synchronisation is triggered in two ways:
 * Each time an administrator logs in
 * Click on the button "Sync Admin Role" on the user page of the apptech Power CID Portal. 
 
@@ -85,4 +85,4 @@ If a user has been removed as owner, he/she can only use the apptech Power CID P
 
 ![Screenshot 2023-07-24 142657](https://github.com/appliedtechnologies/PowerCIDPortal/assets/65557623/8b661a4a-a8a4-4c47-bf64-a60da7ed8f3c)
 
-Manual assignment of the user role "at Power CID Admin" is not possible via the user administration integrated in the apptech Power CID Portal. If a user is to be assigned this role, it is mandatory that this user be stored as the owner of the application in the Azure Active Directory (see  [Ownership](https://github.com/appliedtechnologies/PowerCIDPortal/wiki/Setup-and-maintenance-of-a-tenant/#ownership)).
+Manual assignment of the user role "at Power CID Admin" is not possible via the user administration integrated in the apptech Power CID Portal. If a user is to be assigned this role, it is mandatory that this user is assigned as an owner of the application in the Azure Active Directory (see  [Ownership](https://github.com/appliedtechnologies/PowerCIDPortal/wiki/Setup-and-maintenance-of-a-tenant/#ownership)).
